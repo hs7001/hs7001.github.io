@@ -76,7 +76,6 @@ h1{margin:calc(16 * var(--u)) 0 0;font-size:calc(126 * var(--u));line-height:.96
 .stat-card.soft .stat-label{color:#5c5b56}
 .stat-foot{font-size:calc(12 * var(--u));letter-spacing:.08em;border-top:1px solid rgba(255,255,255,.18);padding-top:calc(9 * var(--u));color:rgba(255,255,255,.55)}
 .stat-card.soft .stat-foot{border-color:rgba(17,17,16,.14);color:#6a6964}
-.hero-rule{position:absolute;left:calc(57 * var(--u));bottom:calc(22 * var(--u));width:calc(525 * var(--u));display:flex;flex-wrap:wrap;align-items:center;gap:calc(7 * var(--u)) calc(8 * var(--u));z-index:4}.hero-rule span{white-space:nowrap;padding:calc(5 * var(--u)) calc(11 * var(--u));border-radius:999px;background:rgba(255,255,255,.68);border:1px solid rgba(17,17,16,.08);font-size:calc(12.5 * var(--u));font-weight:650;letter-spacing:.04em;color:#4c4b47}.hero-rule i{display:none;font-style:normal;color:#5c5b56}
 
 /* ---------------- BAR ---------------- */
 .bar{height:calc(111 * var(--u));border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 calc(57 * var(--u));font-size:calc(15.5 * var(--u));letter-spacing:.16em;font-weight:650}
@@ -100,28 +99,23 @@ h1{margin:calc(16 * var(--u)) 0 0;font-size:calc(126 * var(--u));line-height:.96
 .sec-idx{font-size:calc(15 * var(--u));letter-spacing:.2em;color:var(--accent);font-weight:700}
 .sec-title{font-size:calc(50 * var(--u));font-weight:700;letter-spacing:-.035em;margin:0;line-height:1.15}
 .sec-en{font-size:calc(14.5 * var(--u));letter-spacing:.2em;color:var(--muted);margin-left:auto;font-weight:650}
-.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:calc(80 * var(--u));align-items:start}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:calc(80 * var(--u));align-items:start}
 .about-lead{font-size:calc(32 * var(--u));line-height:1.55;font-weight:500;letter-spacing:-.02em;margin:0}
 .about-lead strong{color:var(--accent);font-weight:600}
 .about-body p{font-size:calc(18 * var(--u));line-height:1.9;color:#b5b4ae;margin:0 0 calc(20 * var(--u))}
-.cred-list{display:flex;flex-wrap:wrap;gap:calc(10 * var(--u));margin-top:calc(28 * var(--u))}
-.cred{padding:calc(10 * var(--u)) calc(16 * var(--u));border:1px solid var(--line);border-radius:999px;font-size:calc(15 * var(--u));color:#d5d4ce}
 
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:calc(16 * var(--u))}
-.card{min-height:calc(270 * var(--u));padding:calc(34 * var(--u));border:1px solid var(--line);border-radius:calc(14 * var(--u));background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.012));display:flex;flex-direction:column;justify-content:space-between;transition:transform .3s cubic-bezier(.22,.8,.24,1),border-color .3s}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(16 * var(--u))}
+.card{min-height:calc(350 * var(--u));padding:calc(34 * var(--u));border:1px solid var(--line);border-radius:calc(14 * var(--u));background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.012));display:flex;flex-direction:column;justify-content:flex-start;transition:transform .3s cubic-bezier(.22,.8,.24,1),border-color .3s}
+.card>div:last-child{display:flex;flex-direction:column;flex:1}
 .card:hover{transform:translateY(-6px);border-color:rgba(197,163,110,.55)}
 .card-top{display:flex;justify-content:space-between;align-items:center}
 .card-num{font-size:calc(14 * var(--u));letter-spacing:.18em;color:var(--accent);font-weight:700}
 .card-tag{font-size:calc(13 * var(--u));letter-spacing:.12em;color:var(--muted)}
 .card h3{font-size:calc(31 * var(--u));font-weight:650;letter-spacing:-.02em;margin:calc(28 * var(--u)) 0 calc(14 * var(--u))}
 .card p{font-size:calc(17.5 * var(--u));line-height:1.8;color:#a9a8a2;margin:0}
+.card-metrics{display:flex;flex-wrap:wrap;gap:calc(8 * var(--u));margin-top:auto;padding-top:calc(20 * var(--u))}
+.card-metrics span{padding:calc(6 * var(--u)) calc(11 * var(--u));border-radius:999px;border:1px solid rgba(197,163,110,.32);background:rgba(197,163,110,.06);font-size:calc(13 * var(--u));font-weight:650;letter-spacing:.02em;color:#d8c39b;white-space:nowrap}
 
-.rows{border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:calc(90 * var(--u)) 1.1fr 1.3fr;gap:calc(30 * var(--u));align-items:center;padding:calc(38 * var(--u)) 0;border-bottom:1px solid var(--line);transition:padding .3s cubic-bezier(.22,.8,.24,1)}
-.row:hover{padding-left:calc(14 * var(--u));background:linear-gradient(90deg,rgba(197,163,110,.07),transparent 60%)}
-.row-num{font-size:calc(15 * var(--u));letter-spacing:.16em;color:var(--accent);font-weight:700}
-.row h3{font-size:calc(35 * var(--u));font-weight:650;letter-spacing:-.025em;margin:0}
-.row p{font-size:calc(17.5 * var(--u));line-height:1.8;color:#a9a8a2;margin:0}
 
 .timeline{position:relative;border-left:1px solid var(--line);margin-left:calc(12 * var(--u));padding-left:calc(48 * var(--u))}
 .tl-item{position:relative;padding-bottom:calc(56 * var(--u))}
@@ -132,18 +126,11 @@ h1{margin:calc(16 * var(--u)) 0 0;font-size:calc(126 * var(--u));line-height:.96
 .tl-path{display:flex;flex-wrap:wrap;align-items:center;gap:calc(10 * var(--u));margin:calc(18 * var(--u)) 0;font-size:calc(15 * var(--u));color:#e2e1db}
 .tl-path i{font-style:normal;color:var(--accent)}
 .tl-item p{font-size:calc(17.5 * var(--u));line-height:1.85;color:#a9a8a2;margin:0;max-width:calc(760 * var(--u))}
-.edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:calc(16 * var(--u));margin-top:calc(70 * var(--u))}
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(16 * var(--u));margin-top:calc(70 * var(--u))}
 .edu-card{border:1px solid var(--line);border-radius:calc(14 * var(--u));padding:calc(30 * var(--u))}
 .edu-card small{font-size:calc(13.5 * var(--u));letter-spacing:.18em;color:var(--muted);font-weight:650}
 .edu-card h3{font-size:calc(26 * var(--u));font-weight:650;margin:calc(14 * var(--u)) 0 0;line-height:1.45}
 
-.collab-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(16 * var(--u))}
-.collab-card{border:1px solid var(--line);border-radius:calc(14 * var(--u));padding:calc(28 * var(--u));background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.012));transition:transform .3s cubic-bezier(.22,.8,.24,1),border-color .3s}
-.collab-card:hover{transform:translateY(-5px);border-color:rgba(197,163,110,.55)}
-.collab-card>span{font-size:calc(14 * var(--u));letter-spacing:.18em;color:var(--accent);font-weight:700}
-.collab-card h3{font-size:calc(25 * var(--u));font-weight:650;letter-spacing:-.02em;margin:calc(24 * var(--u)) 0 calc(12 * var(--u))}
-.collab-card p{font-size:calc(16 * var(--u));line-height:1.8;color:#a9a8a2;margin:0}
-@media (max-width:1100px){.collab-grid{grid-template-columns:repeat(2,1fr)}}
 
 .contact-panel{border:1px solid rgba(197,163,110,.36);border-radius:calc(18 * var(--u));padding:calc(72 * var(--u));background:radial-gradient(ellipse at 85% 10%,rgba(197,163,110,.13),transparent 55%),#111110;display:grid;grid-template-columns:1.25fr .75fr;gap:calc(60 * var(--u));align-items:end}
 .contact-panel .sec-idx{display:block;margin-bottom:calc(22 * var(--u))}
@@ -205,15 +192,13 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
   .stats-frame{position:relative;left:auto;top:auto;width:auto;margin:calc(18 * var(--u)) calc(20 * var(--u)) 0;height:auto}
   .stat-card{min-height:calc(145 * var(--u));padding:calc(16 * var(--u))}
   .stat-num{font-size:calc(36 * var(--u))}
-  .hero-rule{position:relative;left:auto;bottom:auto;width:auto;display:block;margin:calc(24 * var(--u)) calc(20 * var(--u)) 0;font-size:calc(10.5 * var(--u));font-weight:650;letter-spacing:.12em;line-height:1.7;color:#5c5b56}
-  .hero-rule span{padding:0;background:none;border:0;border-radius:0;white-space:normal;font-size:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit}
-  .hero-rule i{display:inline}
   .bar{height:calc(76 * var(--u));padding:0 calc(20 * var(--u));font-size:calc(10 * var(--u));letter-spacing:.1em}
   .bar span:last-child{display:none}
   .bar-disc{width:calc(28 * var(--u));height:calc(28 * var(--u))}
   .statement{padding:calc(96 * var(--u)) calc(20 * var(--u)) calc(100 * var(--u))}
   .statement p{font-size:calc(26 * var(--u));line-height:1.55}
   .statement .sub{font-size:calc(15 * var(--u));margin-top:calc(34 * var(--u))}
+  .br-d{display:none}
   .section{padding:calc(72 * var(--u)) calc(20 * var(--u))}
   .sec-head{flex-wrap:wrap;gap:calc(8 * var(--u));margin-bottom:calc(36 * var(--u))}
   .sec-title{font-size:calc(30 * var(--u))}
@@ -221,13 +206,11 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
   .about-grid,.cards,.edu-grid,.contact-panel{grid-template-columns:1fr;gap:calc(26 * var(--u))}
   .about-lead{font-size:calc(21 * var(--u))}
   .about-body p{font-size:calc(14 * var(--u))}
-  .cred{padding:calc(8 * var(--u)) calc(12 * var(--u));font-size:calc(11 * var(--u))}
   .card{min-height:auto;padding:calc(24 * var(--u))}
   .card h3{font-size:calc(21 * var(--u))}
   .card p{font-size:calc(13.5 * var(--u))}
-  .row{grid-template-columns:1fr;gap:calc(10 * var(--u));padding:calc(26 * var(--u)) 0}
-  .row h3{font-size:calc(23 * var(--u))}
-  .row p{font-size:calc(13.5 * var(--u))}
+  .card-metrics{gap:calc(6 * var(--u));margin-top:calc(12 * var(--u))}
+  .card-metrics span{padding:calc(4 * var(--u)) calc(8 * var(--u));font-size:calc(10.5 * var(--u))}
   .timeline{padding-left:calc(30 * var(--u));margin-left:calc(6 * var(--u))}
   .tl-item::before{left:calc(-34 * var(--u))}
   .tl-item{padding-bottom:calc(36 * var(--u))}
@@ -236,10 +219,6 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
   .tl-item p{font-size:calc(13.5 * var(--u))}
   .edu-card{padding:calc(22 * var(--u))}
   .edu-card h3{font-size:calc(18 * var(--u))}
-  .collab-grid{grid-template-columns:1fr;gap:calc(12 * var(--u))}
-  .collab-card{padding:calc(20 * var(--u))}
-  .collab-card h3{font-size:calc(19 * var(--u));margin:calc(14 * var(--u)) 0 calc(8 * var(--u))}
-  .collab-card p{font-size:calc(13 * var(--u))}
   .contact-panel{padding:calc(34 * var(--u)) calc(24 * var(--u))}
   .contact-panel h2{font-size:calc(31 * var(--u))}
   .contact-info a.mail{font-size:calc(20 * var(--u))}
@@ -249,11 +228,10 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
   .hero{display:flex;flex-direction:column;align-items:center}
   .nav{margin-left:auto;margin-right:auto}
   .hero-meta{right:calc(40 * var(--u))}
-  .hero-left,.portrait-parallax,.hero-side,.stats-frame,.hero-rule{width:calc(620 * var(--u));max-width:calc(620 * var(--u));margin-left:auto;margin-right:auto}
+  .hero-left,.portrait-parallax,.hero-side,.stats-frame{width:calc(620 * var(--u));max-width:calc(620 * var(--u));margin-left:auto;margin-right:auto}
   .hero-left{padding-left:0;padding-right:0}
   .hero-about{max-width:calc(540 * var(--u))}
   .stats-frame{margin-top:calc(18 * var(--u))}
-  .hero-rule{margin-bottom:0}
   footer{justify-content:center}
 }
 @media (max-width:760px){
@@ -274,8 +252,7 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
     <span class="nav-ind" id="navInd" aria-hidden="true"></span>
     <a href="#top" class="active">首页</a>
     <a href="#about">关于</a>
-    <a href="#strength">优势</a>
-    <a href="#directions">能力</a>
+    <a href="#achievements">成果</a>
     <a href="#career">经历</a>
     <a href="#contact">联系</a>
   </nav>
@@ -288,7 +265,7 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
     <div class="eyebrow stagger" style="animation-delay:.16s">HUANG SONG · 黄嵩</div>
     <div class="mask-line"><h1><span class="title-line">黄嵩</span></h1></div>
     <div class="hero-role stagger" style="animation-delay:.32s">医学卓越负责人<em>医学事务 · 人才发展 · AI 应用</em></div>
-    <p class="hero-about stagger" style="animation-delay:.4s">带领 270+ 人医学团队的人才发展与能力建设，推动 AI 在组织中的真实落地。</p>
+    <p class="hero-about stagger" style="animation-delay:.4s">负责 270+ 人医学团队的人才发展、能力提升与绩效机制建设。</p>
     <div class="hero-cta stagger" style="animation-delay:.48s"><a class="btn-dark" href="#about">浏览履历 <span class="arrow">↓</span></a></div>
   </div>
 
@@ -317,11 +294,10 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
     </div>
     <div class="stat-card soft">
       <div class="stat-num"><span data-count="1000">0</span>+</div>
-      <div class="stat-label">累计培训人次<br>2 门原创 AI 课程</div>
+      <div class="stat-label">累计培训人次<br>覆盖医学部全员</div>
       <div class="stat-foot">20+ 场培训落地</div>
     </div>
   </div>
-  <div class="hero-rule stagger" style="animation-delay:.64s"><span>GCDF 全球职业规划师</span><i> · </i><span>AACTP 认证翻转培训师</span><i> · </i><span>经济师（人力资源）中级</span></div>
 </header>
 
 <div class="bar">
@@ -331,94 +307,75 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
 </div>
 
 <section class="statement" aria-label="核心主张">
-  <p id="statementText">把复杂的医学与组织问题，变成可被学习、可被复用、可被落地的能力。</p>
-  <p class="sub">从一线医学联络到组织人才发展，<em>让专业经验真正转化为团队产出。</em></p>
+  <p id="statementText">做医学团队的人才发展与能力建设，
+让 AI 成为团队的能力，
+并持续推进 AI 赋能。</p>
+  <p class="sub">从一线业务到医学事务，再到组织人才发展，<em>让专业经验真正转化为团队产出。</em></p>
 </section>
 
 <main>
   <section class="section" id="about">
     <div class="sec-head"><span class="sec-idx">01 /</span><h2 class="sec-title">关于黄嵩</h2><span class="sec-en">ABOUT</span></div>
     <div class="about-grid">
-      <p class="about-lead enter">横跨<strong>一线业务、医学事务与组织人才发展</strong>的复合视角，专注把 AI 与专业能力变成可复制的组织能力。</p>
+      <p class="about-lead enter">横跨<strong>一线业务、医学事务与组织人才发展</strong>，<br class="br-d">形成从业务到组织的复合视角。</p>
       <div class="about-body enter">
         <p>现任世界500强制药企业医学卓越负责人，带领团队负责医学部 270+ 人的人才发展、能力提升、绩效考核与流程优化。</p>
-        <p>职业路径覆盖医药专员、医学联络官（MSL）、医学顾问（Medical Adviser）到医学卓越，长期在组织内部推动 AI 落地与培训体系建设；担任世界500强制药企业医学事务 AI 工作组负责人、研发实验室 AI 社群内容组负责人。</p>
-        <div class="cred-list">
-          <span class="cred">华中科技大学 · 药理学硕士</span>
-          <span class="cred">北京理工大学 · MBA</span>
-          <span class="cred">GCDF 全球职业规划师</span>
-          <span class="cred">AACTP 认证翻转培训师</span>
-          <span class="cred">经济师（人力资源）中级</span>
-          <span class="cred">Workbuddy OPC 认证</span>
-          <span class="cred">Workbuddy Nova 北京大使</span>
-        </div>
+        <p>职业路径覆盖医药专员、医学联络官（MSL）、医学顾问（Medical Adviser）到医学卓越；担任世界500强制药企业医学事务 AI 工作组负责人、研发实验室 AI 社群内容组负责人。</p>
       </div>
     </div>
   </section>
 
-  <section class="section" id="strength">
-    <div class="sec-head"><span class="sec-idx">02 /</span><h2 class="sec-title">核心优势</h2><span class="sec-en">STRENGTHS</span></div>
+  <section class="section" id="achievements">
+    <div class="sec-head"><span class="sec-idx">02 /</span><h2 class="sec-title">代表成果</h2><span class="sec-en">SELECTED WORK</span></div>
     <div class="cards">
       <article class="card enter">
-        <div class="card-top"><span class="card-num">01</span><span class="card-tag">AI & CURRICULUM</span></div>
-        <div><h3>AI 应用与课程开发</h3><p>创立医学部 AI 卓越工作组，独立设计 2 门 AI 培训课程；作为医学部 AI 联络人及研发实验室 AI 社群内容组负责人，推动多个 AI 项目落地。</p></div>
+        <div class="card-top"><span class="card-num">01</span><span class="card-tag">AI LITERACY</span></div>
+        <div>
+          <h3>AI 通识与团队赋能</h3>
+          <p>面向医学事务部同事开设 AI 通识课，已开展 4 期，让同事从接触 AI 到在真实工作中使用 AI；并创立医学部 AI 卓越工作组。</p>
+          <div class="card-metrics"><span>4 期</span><span>课程反馈 9.5/10</span></div>
+        </div>
       </article>
       <article class="card enter">
-        <div class="card-top"><span class="card-num">02</span><span class="card-tag">LEARNING & DEVELOPMENT</span></div>
-        <div><h3>培训与人才发展</h3><p>筹备并落地 20+ 场培训（含内部及原创课程），累计培训 1000+ 人次；举办多届管理人员能力提升项目。</p></div>
+        <div class="card-top"><span class="card-num">02</span><span class="card-tag">AI LITERATURE</span></div>
+        <div>
+          <h3>AI 辅助医学文献检索</h3>
+          <p>聚焦医学事务日常最高频的文献检索场景，设计并落地《AI 辅助医学文献检索》课程 3 期；学员课后把方法用于实际工作，并与外部专家延续出会议与文章合作。</p>
+          <div class="card-metrics"><span>3 期</span><span>课程反馈 9.5/10</span></div>
+        </div>
       </article>
       <article class="card enter">
-        <div class="card-top"><span class="card-num">03</span><span class="card-tag">MEDICAL AFFAIRS</span></div>
-        <div><h3>医学事务与专家协作</h3><p>与 200+ 位抗感染及肿瘤领域头部专家密切协作，具备专业内容沉淀与跨部门沟通经验。</p></div>
+        <div class="card-top"><span class="card-num">03</span><span class="card-tag">TALENT &amp; L&amp;D</span></div>
+        <div>
+          <h3>培训体系与管理人员培养</h3>
+          <p>面向医学部全员持续开展培训，累计 20+ 场、1000+ 人次；管理人员培训每年一届、每届 60 人，并配套课后 follow-up。</p>
+          <div class="card-metrics"><span>20+ 场</span><span>1000+ 人次</span><span>每年 60 位管理者</span></div>
+        </div>
       </article>
-      <article class="card enter">
-        <div class="card-top"><span class="card-num">04</span><span class="card-tag">CAREER & ALIGNMENT</span></div>
-        <div><h3>职业规划与跨部门协同</h3><p>以 GCDF 职业规划师、AACTP 认证翻转培训师与人力资源中级经济师资质，协调 L&D、HR、IT 等多部门推动项目落地。</p></div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section" id="directions">
-    <div class="sec-head"><span class="sec-idx">03 /</span><h2 class="sec-title">跨界能力</h2><span class="sec-en">CROSS-DISCIPLINARY</span></div>
-    <div class="rows">
-      <div class="row enter"><span class="row-num">能力一</span><h3>AI 应用与提效</h3><p>聚焦职场场景中的 AI 实操与原创课程设计，沉淀组织内 AI 工作组与社群的落地经验。</p></div>
-      <div class="row enter"><span class="row-num">能力二</span><h3>职业发展与转型</h3><p>结合医疗行业多岗位实践与 GCDF 职业规划师训练，关注岗位认知、能力进阶与职业决策。</p></div>
-      <div class="row enter"><span class="row-num">能力三</span><h3>表达及沟通</h3><p>具备《4D 公众表达》《全脑沟通》《金字塔原理》等课程授权认证，长期关注公众表达与结构化沟通。</p></div>
     </div>
   </section>
 
   <section class="section" id="career">
-    <div class="sec-head"><span class="sec-idx">04 /</span><h2 class="sec-title">职业经历与资质</h2><span class="sec-en">EXPERIENCE</span></div>
+    <div class="sec-head"><span class="sec-idx">03 /</span><h2 class="sec-title">职业经历与资质</h2><span class="sec-en">EXPERIENCE</span></div>
     <div class="timeline enter">
       <div class="tl-item">
         <div class="tl-date">2013.4 — 至今</div>
         <h3>世界500强制药企业 · 医学卓越负责人</h3>
-        <div class="tl-path"><span>医学专员</span><i>→</i><span>医学联络官 MSL</span><i>→</i><span>医学顾问 MA</span><i>→</i><span>医学卓越 ME</span></div>
-        <p>目前负责医学部 270+ 员工人才发展与能力提升；落地 20+ 场培训（含 2 门原创 AI 课程，1000+ 人次），创立部门 AI 卓越工作组。</p>
+        <div class="tl-path"><span>医药专员</span><i>→</i><span>医学联络官 MSL</span><i>→</i><span>医学顾问 Medical Adviser</span><i>→</i><span>医学卓越 ME</span></div>
+        <p>现任医学卓越负责人，负责医学部人才发展、能力提升与绩效机制建设。</p>
       </div>
     </div>
     <div class="edu-grid">
       <div class="edu-card enter"><small>EDUCATION</small><h3>华中科技大学 · 药理学硕士<br>北京理工大学 · MBA</h3></div>
       <div class="edu-card enter"><small>CERTIFICATIONS</small><h3>GCDF 全球职业规划师 · AACTP 认证翻转培训师<br>经济师（人力资源）中级职称</h3></div>
       <div class="edu-card enter"><small>AI COMMUNITY</small><h3>Workbuddy OPC 认证<br>Workbuddy Nova 北京大使<br>世界500强制药企业医学事务 AI 工作组负责人</h3></div>
-      <div class="edu-card enter"><small>CONTACT</small><h3>联系邮箱：hs7001@163.com<br>个人简介与职业履历展示</h3></div>
-    </div>
-  </section>
-
-  <section class="section" id="achievements">
-    <div class="sec-head"><span class="sec-idx">05 /</span><h2 class="sec-title">关键成果与实践</h2><span class="sec-en">ACHIEVEMENTS</span></div>
-    <div class="collab-grid">
-      <article class="collab-card enter"><span>01</span><h3>组织能力建设</h3><p>主导医学部 270+ 员工的人才发展与能力提升，持续完善学习体系与绩效机制。</p></article>
-      <article class="collab-card enter"><span>02</span><h3>原创 AI 课程</h3><p>独立设计 2 门 AI 培训课程，创立部门 AI 卓越工作组，推动多个 AI 项目在真实场景落地。</p></article>
-      <article class="collab-card enter"><span>03</span><h3>培训体系落地</h3><p>累计组织并落地 20+ 场培训，覆盖 1000+ 人次，举办多届管理人员能力提升项目。</p></article>
-      <article class="collab-card enter"><span>04</span><h3>跨部门与专家协作</h3><p>与 200+ 位抗感染及肿瘤领域头部专家保持专业协作，联动 L&amp;D、HR、IT 推进组织项目。</p></article>
     </div>
   </section>
 
   <section class="section" id="contact">
     <div class="contact-panel enter">
       <div>
-        <span class="sec-idx">06 / CONTACT</span>
+        <span class="sec-idx">04 / CONTACT</span>
         <h2>以专业沉淀，<br>持续创造组织价值。</h2>
       </div>
       <div class="contact-info">
@@ -445,6 +402,12 @@ footer{padding:calc(40 * var(--u)) calc(57 * var(--u));border-top:1px solid var(
   st.textContent = '';
   var chars = [];
   for (var i=0;i<text.length;i++){
+    if (text[i] === '\n') {
+      var br = document.createElement('br');
+      br.className = 'br-d';
+      st.appendChild(br);
+      continue;
+    }
     var s = document.createElement('span');
     s.className = 'w';
     s.textContent = text[i] === ' ' ? '\u00a0' : text[i];
